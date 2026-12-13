@@ -27,7 +27,6 @@ Sin `make` (p. ej. en Windows): `python main.py instances/city_n10.json --algo a
 | `experiments/` | Generador de instancias y banco de pruebas |
 | `results/` | Resultados crudos (`raw.json`), resumen (`summary.csv`) y figuras |
 | `tests/` | Geometría, hipervolumen, factibilidad, B&B contra fuerza bruta |
-| `docs/` | Memoria (PDF y su generador) |
 
 ## Formato de instancia
 ```json
