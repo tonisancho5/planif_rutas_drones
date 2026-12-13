@@ -2,7 +2,7 @@ PY ?= python3
 INSTANCE ?= instances/city_n10.json
 ALGO ?= all
 
-.PHONY: install run test instances experiments memoria
+.PHONY: install run test instances experiments
 
 install:
 	$(PY) -m pip install -r requirements.txt
