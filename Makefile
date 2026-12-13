@@ -19,5 +19,3 @@ instances:
 experiments:
 	$(PY) -m experiments.run
 
-memoria:
-	$(PY) docs/memoria.py --nombre "$(NOMBRE)" --fecha "$(FECHA)" --repo "$(REPO)"
